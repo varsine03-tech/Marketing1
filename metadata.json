@@ -1,0 +1,6 @@
+{
+  "name": "Տնտեսագիտություն և Բիզնեսի Հիմքեր",
+  "description": "Ինտերակտիվ ուսումնական սլայդներ և գործիքներ Տնտեսագիտության, Բանկային համակարգի և Ձեռնարկատիրության հիմունքների վերաբերյալ։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

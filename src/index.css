@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Armenian:wght@300;400;500;600;700&family=Noto+Serif+Armenian:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Armenian", "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Noto Serif Armenian", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-parchment-50: #fafaf7;
+  --color-parchment-100: #f5f5ee;
+  --color-parchment-200: #e8e8dc;
+  --color-emerald-slate-800: #1a2f2b;
+  --color-emerald-slate-900: #0f1c1a;
+  --color-emerald-slate-950: #070e0d;
+}
+
+body {
+  background-color: var(--color-parchment-50);
+  font-family: var(--font-sans);
+  color: #1c2421;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
